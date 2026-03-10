@@ -12,3 +12,6 @@ def get_numbers(n, even=True):
 
 get_numbers(20)
 get_numbers(20, False)
+
+# New code
+test = 10
