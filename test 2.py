@@ -15,3 +15,4 @@ get_numbers(20, False)
 
 # New code
 test = 10
+test2 = 20 
