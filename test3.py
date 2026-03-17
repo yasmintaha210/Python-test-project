@@ -12,3 +12,5 @@ print("names", len(customer_names))
 print("ids", len(customer_ids))
 
 customer_lists(customer_names, customer_ids)
+
+test3 = 90
