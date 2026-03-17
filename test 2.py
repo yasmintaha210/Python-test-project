@@ -13,6 +13,6 @@ def get_numbers(n, even=True):
 get_numbers(20)
 get_numbers(20, False)
 
+<<<<<<< HEAD
 # New code
 test = 10
-test2 = 20 
